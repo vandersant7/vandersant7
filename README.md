@@ -1,32 +1,39 @@
 # Evandro Santos
-🏷Apaixonado por tecnologia.
 
-## Conecte-se comigo
-[![Perfil DIO](https://img.shields.io/badge/-Meu%20Perfil%20na%20DIO-30A3DC?style=for-the-badge)](https://www.dio.me/users/vandersant7)
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=E94D5F)](mailto:vandersant7@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=30A3DC)](https://linkedin.com/in/evandrojsantos)
+Desenvolvedor Full Stack com foco em **C#/.NET** e **Angular**, em Salvador/BA.
+Construo aplicações web completas — API, banco de dados, autenticação, testes e CI —
+e escrevo sobre C#, .NET e IA sem hype.
 
-## Github stats
- ![radical](https://github-readme-stats.vercel.app/api?username=vandersant7&show_icons=true&hide=contribs,prs&cache_seconds=86400&theme=radical)  
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=vandersant7&layout=compact&bg_color=000&border_color=30A3DC&title_color=E94D5F&text_color=FFF)
+Também atuo com suporte técnico e ensino de Ciências/Biologia, o que me deu
+prática diária de diagnosticar problema, explicar com clareza e documentar.
 
-## Formação em andamento
+## Projetos em destaque
 
-## Bootcamps concluídos
-[<img src="https://hermes.dio.me/tracks/2b3eb506-d986-4a63-b353-c086684ff557.png" width="100">](https://www.dio.me/certificate/F45EZIM8/share) 
-[<img src="https://hermes.dio.me/tracks/d52b70b8-8214-44dd-a9f4-92a48dc79818.png" width="80" alt="Formação Node.js Fundamentals">](https://web.dio.me/)
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [emprestimos-mvc-dotnet](https://github.com/vandersant7/emprestimos-mvc-dotnet) | Sistema de empréstimos de livros com regras de domínio, papéis Admin/Leitor, dashboard e testes contra PostgreSQL real no CI | ASP.NET Core MVC (.NET 10), Clean Architecture, Identity, EF Core, PostgreSQL, Docker |
+| [shopcart-react](https://github.com/vandersant7/shopcart-react) · [demo](https://shopcart-react-sand.vercel.app) | E-commerce demonstrativo com busca e filtros, carrinho e favoritos persistentes e checkout validado | React, TypeScript, Vite, Material UI, testes e CI |
+| [angular-projeto-blog](https://github.com/vandersant7/angular-projeto-blog) | Blog "Entre Código e IA": conteúdo em Markdown como fonte da verdade, SSR/prerender e SEO por post | Angular, TypeScript, Markdown |
+| [organizador-tarefas](https://github.com/vandersant7/organizador-tarefas) | API de tarefas com CRUD, DTOs e filtros | .NET Minimal API, EF Core, Swagger/OpenAPI |
+| [AutoTrackMinimalApi](https://github.com/vandersant7/AutoTrackMinimalApi) | API de veículos com autenticação e papéis | ASP.NET Core Minimal API, JWT, EF Core |
 
-## Cursos
+Além dos públicos, desenvolvo projetos privados, como uma landing page
+comercial em Astro + TypeScript e uma API de finanças pessoais em .NET.
 
-[<img src="https://hermes.dio.me/courses/badge/92b14ead-e8b4-4eca-ab08-6800c8242469.png" width="80">](https://www.dio.me/certificate/PVCSCUAC/share)
+## Stack
 
+- **Back-end:** C#, .NET, ASP.NET Core (MVC e Minimal APIs), EF Core, SQL Server, PostgreSQL
+- **Front-end:** Angular, TypeScript, JavaScript, HTML, CSS/SCSS; React e Node.js em nível básico
+- **Práticas:** Git/GitHub, Postman, testes automatizados, CI no GitHub Actions, Docker
+- **IA no fluxo de trabalho:** uso assistentes de código no dia a dia, com revisão e testes do que é gerado
 
-## 🔗 Artigos que recomendo
-[Guia completo para dominar a carreira full stack](https://web.dio.me/articles/o-guia-completo-para-dominar-a-carreira-full-stack-com-a-dio?back=%2Fhome&page=1&order=oldest)  
-[Guia completo para dominar a carreira front-end](https://web.dio.me/articles/o-guia-completo-para-dominar-a-carreira-front-end-com-a-dio-OV3F8H?back=%2Fhome&page=1&order=oldest)
+## Formação
 
+- Análise e Desenvolvimento de Sistemas — Faculdade IMES (concluído, colação de grau em andamento)
+- Técnico em Desenvolvimento de Sistemas — Escola Técnica FAT (em andamento)
+- Licenciatura em Biologia — UniFTC
 
+## Contato
 
-
-
-
+- LinkedIn: [linkedin.com/in/vandrodev](https://www.linkedin.com/in/vandrodev)
+- E-mail: evandro_sants@hotmail.com
