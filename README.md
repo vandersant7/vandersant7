@@ -16,6 +16,7 @@ prática diária de diagnosticar problema, explicar com clareza e documentar.
 | [angular-projeto-blog](https://github.com/vandersant7/angular-projeto-blog) | Blog "Entre Código e IA": conteúdo em Markdown como fonte da verdade, SSR/prerender e SEO por post | Angular, TypeScript, Markdown |
 | [valida-cartao-dotnet](https://github.com/vandersant7/valida-cartao-dotnet) | Validação de formato de cartão: bandeira por BIN (incl. Elo/Hipercard) e dígito verificador Luhn, com resultado mascarado | .NET 10, Minimal API, Scalar, Razor Pages, 67 testes, Docker |
 | [frota-api-dotnet](https://github.com/vandersant7/frota-api-dotnet) | API de veículos com placa única validada, busca sem acento, paginação com total, documentação no Scalar e testes contra PostgreSQL real no CI | ASP.NET Core Minimal API (.NET 10), JWT, EF Core, PostgreSQL, Docker |
+| [carbon-calc](https://github.com/vandersant7/carbon-calc) · [demo](https://vandersant7.github.io/carbon-calc/) | Calculadora educacional de emissões de CO₂e de transporte entre cidades brasileiras, com fatores DEFRA/DESNZ 2025 citados e metodologia transparente | HTML, CSS, JavaScript, acessibilidade, 27 testes, GitHub Pages |
 
 Além dos públicos, desenvolvo projetos privados, como uma landing page
 comercial em Astro + TypeScript e uma API de finanças pessoais em .NET.
