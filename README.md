@@ -15,7 +15,7 @@ prática diária de diagnosticar problema, explicar com clareza e documentar.
 | [shopcart-react](https://github.com/vandersant7/shopcart-react) · [demo](https://shopcart-react-sand.vercel.app) | E-commerce demonstrativo com busca e filtros, carrinho e favoritos persistentes e checkout validado | React, TypeScript, Vite, Material UI, testes e CI |
 | [angular-projeto-blog](https://github.com/vandersant7/angular-projeto-blog) | Blog "Entre Código e IA": conteúdo em Markdown como fonte da verdade, SSR/prerender e SEO por post | Angular, TypeScript, Markdown |
 | [valida-cartao-dotnet](https://github.com/vandersant7/valida-cartao-dotnet) | Validação de formato de cartão: bandeira por BIN (incl. Elo/Hipercard) e dígito verificador Luhn, com resultado mascarado | .NET 10, Minimal API, Scalar, Razor Pages, 67 testes, Docker |
-| [frota-api-dotnet](https://github.com/vandersant7/frota-api-dotnet) | API de veículos com autenticação e papéis | ASP.NET Core Minimal API, JWT, EF Core |
+| [frota-api-dotnet](https://github.com/vandersant7/frota-api-dotnet) | API de veículos com placa única validada, busca sem acento, paginação com total, documentação no Scalar e testes contra PostgreSQL real no CI | ASP.NET Core Minimal API (.NET 10), JWT, EF Core, PostgreSQL, Docker |
 
 Além dos públicos, desenvolvo projetos privados, como uma landing page
 comercial em Astro + TypeScript e uma API de finanças pessoais em .NET.
